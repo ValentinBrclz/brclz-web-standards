@@ -1,6 +1,6 @@
 {
   "name": "@valentinbrclz/web-standards",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "private": true,
   "description": "Versioned standards for Astro static sites on Cloudflare Workers Static Assets",
   "repository": {
@@ -109,9 +109,9 @@
     "@types/node": "^26.6.12",
     "ajv": "^8.20.0",
     "playwright": "1.66.0",
-    "posthog-js": "^1.462.0",
+    "posthog-js": "^1.463.0",
     "typescript": "^7.0.2",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.174.0"
   },
   "peerDependencies": {
     "@biomejs/biome": "^2.6.8",

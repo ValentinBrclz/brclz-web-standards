@@ -119,7 +119,7 @@ breaking change from reaching `main`: read the changelog.
   exports. Before 1.0, breaking changes bump the minor version and are listed under "Breaking".
 
 Supported: Node.js ≥ 26 (only version tested), Astro 6 and 7 (smoke-tested with 7.5.2), Wrangler
-4.x (schema-tested with 4.173.1), Biome ≥ 2.6.8, posthog-js ≥ 1.300.
+4.x (schema-tested with 4.174.0), Biome ≥ 2.6.8, posthog-js ≥ 1.300.
 
 Release: `npm run verify` and `npm run test:smoke` green, update `CHANGELOG.md` and `version`,
 merge (optionally tag `vX.Y.Z`).

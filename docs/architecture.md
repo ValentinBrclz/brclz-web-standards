@@ -94,7 +94,7 @@ Verified against the official documentation on 2026-10-29:
 - [Custom-domain Previews](https://developers.cloudflare.com/workers/previews/custom-domains/):
   `previews_enabled = true`, `enabled = false`; Cloudflare adds `X-Robots-Tag: noindex` only on
   workers.dev Previews.
-- Wrangler keys are validated in tests against `wrangler/config-schema.json` (4.173.1) and with
+- Wrangler keys are validated in tests against `wrangler/config-schema.json` (4.174.0) and with
   `wrangler deploy --dry-run`.
 
 ## Worker-generated responses
