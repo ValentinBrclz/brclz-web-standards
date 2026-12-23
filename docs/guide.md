@@ -118,8 +118,8 @@ breaking change from reaching `main`: read the changelog.
 - Major: changed `_headers` output for an existing configuration, removed or renamed keys or
   exports. Before 1.0, breaking changes bump the minor version and are listed under "Breaking".
 
-Supported: Node.js ≥ 26 (only version tested), Astro 6 and 7 (smoke-tested with 7.4.12), Wrangler
-4.x (schema-tested with 4.162.0), Biome ≥ 2.6.8, posthog-js ≥ 1.300.
+Supported: Node.js ≥ 26 (only version tested), Astro 6 and 7 (smoke-tested with 7.5.2), Wrangler
+4.x (schema-tested with 4.173.1), Biome ≥ 2.6.8, posthog-js ≥ 1.300.
 
 Release: `npm run verify` and `npm run test:smoke` green, update `CHANGELOG.md` and `version`,
 merge (optionally tag `vX.Y.Z`).
