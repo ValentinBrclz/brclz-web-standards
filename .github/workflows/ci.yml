@@ -4,7 +4,8 @@ on:
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review]
   push:
-    branches: [main]
+    # Sites use either branch name for production.
+    branches: [main, prod]
   workflow_dispatch:
 
 permissions:
