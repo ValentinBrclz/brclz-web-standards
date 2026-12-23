@@ -61,4 +61,4 @@ jobs:
         with:
           persist-credentials: false
       # Static security analysis of the workflows themselves (template injection, permissions).
-      - run: pipx run zizmor==1.31.1 --offline .github/workflows
+      - run: pipx run zizmor==1.33.1 --offline .github/workflows
