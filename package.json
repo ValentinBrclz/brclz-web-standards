@@ -1,6 +1,6 @@
 {
   "name": "@valentinbrclz/web-standards",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "private": true,
   "description": "Versioned standards for Astro static sites on Cloudflare Workers Static Assets",
   "repository": {
