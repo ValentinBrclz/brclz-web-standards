@@ -1,6 +1,6 @@
 {
   "name": "@valentinbrclz/web-standards",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "private": true,
   "description": "Versioned standards for Astro static sites on Cloudflare Workers Static Assets",
   "repository": {
@@ -103,15 +103,15 @@
     "yaml": "^2.9.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
-    "@types/node": "^26.6.6",
+    "@biomejs/biome": "^2.6.11",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@types/node": "^26.6.12",
     "ajv": "^8.20.0",
-    "playwright": "1.65.1",
-    "posthog-js": "^1.450.0",
+    "playwright": "1.66.0",
+    "posthog-js": "^1.462.0",
     "typescript": "^7.0.2",
-    "wrangler": "^4.163.0"
+    "wrangler": "^4.173.1"
   },
   "peerDependencies": {
     "@biomejs/biome": "^2.6.8",

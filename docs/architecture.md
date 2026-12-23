@@ -94,7 +94,7 @@ Verified against the official documentation on 2026-10-29:
 - [Custom-domain Previews](https://developers.cloudflare.com/workers/previews/custom-domains/):
   `previews_enabled = true`, `enabled = false`; Cloudflare adds `X-Robots-Tag: noindex` only on
   workers.dev Previews.
-- Wrangler keys are validated in tests against `wrangler/config-schema.json` (4.162.0) and with
+- Wrangler keys are validated in tests against `wrangler/config-schema.json` (4.173.1) and with
   `wrangler deploy --dry-run`.
 
 ## Worker-generated responses
@@ -151,7 +151,9 @@ pull the configuration, CSP and schema code and the whole site file into the bun
   cookieless mode when used (otherwise events are dropped), retention. posthog-js ignores
   detected bots, including automated test browsers.
 - **Repository and CI.** Actions pinned to commit SHAs, `permissions: contents: read`,
-  `persist-credentials: false`, inputs through environment variables, no secrets; `zizmor` and
-  `actionlint` check the workflows; Dependabot uses a 7-day cooldown. The Claude Code settings
+  `persist-credentials: false`, inputs through environment variables. The reusable workflow and CI use no
+  secrets; only the Claude review workflow does. `zizmor` and
+  `actionlint` check the workflows in CI; Dependabot
+  uses a 7-day cooldown. The Claude Code settings
   template denies reading secret files and asks before deploys, secrets and `npm publish`; these
   rules guide the agent and are not a security boundary.
