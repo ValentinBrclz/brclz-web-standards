@@ -5,7 +5,7 @@ One `site.config.mjs` per site drives the Astro base configuration and the gener
 (security headers, CSP, Preview `noindex`, caching). The `brclz` CLI also validates `_redirects`
 and the Wrangler file, audits the build for SEO consistency and scaffolds new sites.
 
-Status: 0.3.1, pre-1.0. Read the limitations below before production use.
+Status: 0.3.2, pre-1.0. Read the limitations below before production use.
 
 ## Quick start
 
