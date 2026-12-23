@@ -109,9 +109,9 @@
     "@types/node": "^26.6.12",
     "ajv": "^8.20.0",
     "playwright": "1.66.0",
-    "posthog-js": "^1.462.0",
+    "posthog-js": "^1.463.0",
     "typescript": "^7.0.2",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.174.0"
   },
   "peerDependencies": {
     "@biomejs/biome": "^2.6.8",
