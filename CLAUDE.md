@@ -39,7 +39,8 @@ This codebase is yours. What it's for and how it's built are your call, and you 
   `AGENTS.md` drift, tests).
 - `npm run test:smoke` (network) when touching templates, the CLI, packaging or dependencies. If the
   Playwright browser cannot be downloaded, set `SMOKE_CHROMIUM_PATH`.
-- Workflow changes: `pipx run zizmor==1.33.1 --offline .github/workflows` (version as in `ci.yml`).
+- Workflow changes: `pipx run zizmor==1.33.1 --offline .github/workflows` and `actionlint`, with
+  shellcheck installed (versions as in `ci.yml`).
 - A successful static build is not evidence that production Cloudflare routing was tested.
 - Never disable or bypass a test or check to get a green result, unless asked to.
 

@@ -152,7 +152,8 @@ pull the configuration, CSP and schema code and the whole site file into the bun
   detected bots, including automated test browsers.
 - **Repository and CI.** Actions pinned to commit SHAs, `permissions: contents: read`,
   `persist-credentials: false`, inputs through environment variables. The reusable workflow and CI use no
-  secrets; only the Claude review workflow does. `zizmor` checks the workflows in CI; Dependabot
+  secrets; only the Claude review workflow does. `zizmor` and
+  `actionlint` check the workflows in CI; Dependabot
   uses a 7-day cooldown. The Claude Code settings
   template denies reading secret files and asks before deploys, secrets and `npm publish`; these
   rules guide the agent and are not a security boundary.
