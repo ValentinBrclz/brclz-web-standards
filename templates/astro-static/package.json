@@ -3,12 +3,12 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@astrojs/mdx": "8.2.0",
+    "@astrojs/mdx": "8.2.1",
     "@astrojs/sitemap": "3.7.8",
     "@tailwindcss/vite": "4.3.5",
     "astro": "7.5.2",
     "astro-icon": "1.2.0",
-    "posthog-js": "1.463.0",
+    "posthog-js": "1.467.3",
     "tailwindcss": "4.3.5"
   },
   "devDependencies": {
