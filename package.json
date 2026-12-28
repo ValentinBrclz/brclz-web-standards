@@ -111,7 +111,7 @@
     "playwright": "1.66.0",
     "posthog-js": "^1.463.0",
     "typescript": "^7.0.2",
-    "wrangler": "^4.174.0"
+    "wrangler": "^4.176.2"
   },
   "peerDependencies": {
     "@biomejs/biome": "^2.6.8",
